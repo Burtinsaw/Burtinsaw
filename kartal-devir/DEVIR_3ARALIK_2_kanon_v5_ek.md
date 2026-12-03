@@ -68,3 +68,10 @@ Kanon v4'ün üstüne eklenecek satırlar. Arif'in 3 Aralık kararlarına dayan�
 - Hamzat: "akraba değil" ile "kardeşi Murad" çelişiyor (7. madde ile ağabey seçildi).
 - 1942: Alman ordusu Dağıstan'a ulaşmadı; Konrad'ın dedesinin izi Kuzey Osetya ya da Kabarda olmalı.
 - "Taşdelen" soyadı 1934 öncesi kayıtlarda geçemez (Soyadı Kanunu). 1859 ve 2011 kayıtlarında atanın Avarca adı geçmeli; Türkçe karşılığının "Taşdelen" olması bir ipucuna çevrilebilir.
+
+## Ek (yerel oturumun 3 Aralık bildirimi): Karar 21
+21. **1942: Nazilerin Dağıstan'a gizli seferi romanda yer alacak.** Alman ordusu Dağıstan'a ulaşmadı; cephe Kasım 1942'de Ordjonikidze/Gizel'de durdu. Dargavs da büyük ihtimalle Alman eline geçmedi. Ordudan bağımsız gizli sefer 1942'yi Dağıstan'da tutar.
+   - Gerçek zemin [doğrulanmalı]: Abwehr'in Kafkasyalı göçmen grupları (Brandenburg, Bergmann) Çeçenya ve Dağıstan'a paraşütle indirmesi; Avar göçmen Osman Gube (Ağustos 1942 indirildi, yakalandı); Ernst Schäfer'e verilip Stalingrad sonrası iptal edilen Ahnenerbe Kafkasya seferi planı.
+   - Önerilen kurgu [KURMACA, onay bekliyor]: Konrad'ın dedesi bir Abwehr indirme grubunda "bilimsel danışman", yanında Avar göçmen rehber. Görünür hedef ayaklanma, gerçek hedef Ahnenerbe için mezar ve emanet. Grup Dağ Barı/Aslankaya'ya yaklaşır, mezarı boş bulur, dağılır. Rehber ikiz mührü İran ya da Türkiye üzerinden kaçırır → 1943 Turhal → 1945 Üsküdar/Sebottendorf (ikiz mührün 1942–45 yolu kapanır). Sefer bir NKVD dosyasında kayıtlı; Savin bunu eski arşivden bilir (12. bölümdeki Ahnenerbe takıntısının dayanağı).
+   - Ölçü: Sefer küçük, perişan ve başarısız; Indiana Jones klişesine kaçmamalı.
+   - Açık: Anlatım biçimi (ara bölüm, NKVD sorgu tutanağı ya da dedenin günlüğü) ve hangi bölüme yerleşeceği.
